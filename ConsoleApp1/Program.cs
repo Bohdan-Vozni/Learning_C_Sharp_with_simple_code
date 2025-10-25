@@ -1,0 +1,34 @@
+﻿using System;
+
+
+namespace ConsoleApp1
+{
+   
+    internal class Program
+    {
+        /// <summary>
+        /// змінює кількість елементів в масиві
+        /// </summary>
+        /// <param name="array"></param>
+        static void Resize(ref int [ ] array) 
+        {
+            Console.Write("Input number change array: ");
+            int size;
+            while(true)
+            {
+                if (int.TryParse(Console.ReadLine(), out size)) break;
+                Console.WriteLine("Error");
+            }
+            array = new int[size];
+        }
+        
+        static void Main(string[] args)
+        {
+            int[] arr = new int[10];
+
+            Resize(ref arr);
+
+            Console.WriteLine(arr?.Length ?? 0);
+        }
+    }
+}

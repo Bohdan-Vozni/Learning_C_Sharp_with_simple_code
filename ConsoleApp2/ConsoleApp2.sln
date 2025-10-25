@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp2", "ConsoleApp2\ConsoleApp2.csproj", "{240B8A0E-F570-48EA-9830-95DD6907CA2E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "enum", "enum\enum.csproj", "{7B2A9BA2-A3A8-4C9C-92BE-9E03E15B1585}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ref1", "ref1\ref1.csproj", "{92966639-9A98-41E3-B4A1-A7771225378B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{240B8A0E-F570-48EA-9830-95DD6907CA2E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{240B8A0E-F570-48EA-9830-95DD6907CA2E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{240B8A0E-F570-48EA-9830-95DD6907CA2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{240B8A0E-F570-48EA-9830-95DD6907CA2E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B2A9BA2-A3A8-4C9C-92BE-9E03E15B1585}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B2A9BA2-A3A8-4C9C-92BE-9E03E15B1585}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B2A9BA2-A3A8-4C9C-92BE-9E03E15B1585}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B2A9BA2-A3A8-4C9C-92BE-9E03E15B1585}.Release|Any CPU.Build.0 = Release|Any CPU
+		{92966639-9A98-41E3-B4A1-A7771225378B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92966639-9A98-41E3-B4A1-A7771225378B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92966639-9A98-41E3-B4A1-A7771225378B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92966639-9A98-41E3-B4A1-A7771225378B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
